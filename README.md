@@ -57,6 +57,6 @@ A lógica de negócio foi validada através de testes unitários com **xUnit**, 
 - Validação de regras de negócio (ex: impedir veículos duplicados).
 - Lançamento correto de exceções customizadas.
 
-## 🧑‍💻 Autor
+##  Autor
 
 - **Bruno Paiva** - a31496@alunos.ipca.pt
